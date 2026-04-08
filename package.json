@@ -1,0 +1,17 @@
+{
+  "name": "policy-audit-agent",
+  "version": "1.0.0",
+  "description": "Agente de auditoria de politicas de viagem - Onfly Hackathon 2026",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "audit": "node index.js --once"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
